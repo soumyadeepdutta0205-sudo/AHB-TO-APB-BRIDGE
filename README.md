@@ -21,8 +21,7 @@ The complete design was implemented in Verilog HDL, functionally verified using 
 | Language | Verilog HDL |
 | Simulator | ModelSim |
 | Synthesis Tool | Intel Quartus Prime Lite |
-| Documentation | Typst |
-| Diagram Tool | Draw.io |
+
 
 ---
 
@@ -164,8 +163,7 @@ The design was synthesized using Intel Quartus Prime Lite Edition.
 - Verilog HDL
 - ModelSim
 - Intel Quartus Prime Lite Edition
-- Draw.io
-- Typst
+
 
 ---
 
