@@ -1,3 +1,15 @@
+![Verilog](https://img.shields.io/badge/Language-Verilog-blue)
+
+![RTL Design](https://img.shields.io/badge/Design-RTL-success)
+
+![Quartus](https://img.shields.io/badge/Synthesis-Quartus-orange)
+
+![ModelSim](https://img.shields.io/badge/Simulation-ModelSim-green)
+
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
+
+
 # AHB-TO-APB BRIDGE
 
 ## Overview
